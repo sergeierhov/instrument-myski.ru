@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Магазин инструментов REDVERG в Мысках — садовая, зимняя техника, расходники</title>
+<meta name="description" content="Магазин инструментов в Мысках: REDVERG, Квалитет, Concorde. Снегоуборщики, бензопилы, шуруповёрты, расходники. Ул. Советская, 51Б/3А. Тел. +7 960 907-63-76">
+<style>
+  :root { --red:#d82222; --dark:#1c1c22; --grey:#f4f4f6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',Arial,sans-serif; color:#222; line-height:1.5; }
+  a { text-decoration:none; }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 16px; }
+  /* header */
+  header { background:var(--dark); color:#fff; position:sticky; top:0; z-index:50; }
+  .hbar { display:flex; align-items:center; justify-content:space-between; padding:12px 0; flex-wrap:wrap; gap:10px; }
+  .logo { font-size:22px; font-weight:800; letter-spacing:.5px; }
+  .logo span { color:var(--red); }
+  .hphone { font-size:20px; font-weight:700; color:#fff; }
+  .hphone small { display:block; font-size:12px; font-weight:400; color:#aaa; }
+  .btn { display:inline-block; background:var(--red); color:#fff; padding:12px 26px; border-radius:6px; font-weight:700; }
+  .btn:hover { background:#b71c1c; }
+  .btn-outline { display:inline-block; border:2px solid var(--red); color:var(--red); padding:10px 24px; border-radius:6px; font-weight:700; }
+  /* hero */
+  .hero { background:linear-gradient(120deg,#23232b 60%,#3a1216); color:#fff; padding:64px 0; }
+  .hero h1 { font-size:36px; max-width:640px; }
+  .hero p { margin:16px 0 28px; max-width:560px; color:#d0d0d5; font-size:18px; }
+  .hero .hours { color:#ffd7d7; font-size:14px; margin-top:20px; }
+  section { padding:52px 0; }
+  .grey { background:var(--grey); }
+  h2 { font-size:28px; margin-bottom:28px; }
+  h2 b { color:var(--red); }
+  /* categories */
+  .grid { display:grid; gap:16px; }
+  .g8 { grid-template-columns:repeat(4,1fr); }
+  .g3 { grid-template-columns:repeat(3,1fr); }
+  @media(max-width:900px) { .g8,.g3 { grid-template-columns:repeat(2,1fr); } }
+  @media(max-width:520px) { .g8,.g3 { grid-template-columns:1fr; } }
+  .ccard,.tcard,.wcard { background:#fff; border-radius:10px; padding:20px; box-shadow:0 2px 10px rgba(0,0,0,.07); }
+  .cico { font-size:34px; }
+  .cname { font-weight:700; margin:8px 0 4px; }
+  .cdesc { font-size:13px; color:#666; margin-bottom:14px; }
+  /* products */
+  .tcard { display:flex; flex-direction:column; }
+  .tag { align-self:flex-start; background:#ffeaea; color:var(--red); font-size:11px; font-weight:700; padding:3px 10px; border-radius:20px; text-transform:uppercase; }
+  .tname { font-weight:600; margin:10px 0 6px; flex:1; }
+  .p { font-size:20px; font-weight:800; color:var(--red); }
+  .note { font-size:12px; color:#777; margin-top:4px; }
+  .btn-sm { margin-top:12px; text-align:center; background:var(--red); color:#fff; padding:9px 14px; border-radius:6px; font-size:14px; font-weight:700; }
+  /* why */
+  .wname { font-weight:700; margin-bottom:6px; }
+  .wdesc { font-size:14px; color:#555; }
+  /* contacts */
+  .contacts { background:var(--dark); color:#fff; }
+  .contacts h2 { color:#fff; }
+  .crow { display:grid; grid-template-columns:1fr 1fr; gap:32px; }
+  @media(max-width:800px) { .crow { grid-template-columns:1fr; } }
+  .cval { font-size:20px; font-weight:700; color:#fff; }
+  .clabel { font-size:13px; color:#aaa; margin-bottom:4px; }
+  .mapbtn { display:inline-block; margin-top:14px; background:#fff; color:var(--dark); padding:12px 22px; border-radius:6px; font-weight:700; }
+  footer { background:#121216; color:#888; font-size:13px; padding:18px 0; text-align:center; }
+  .wa-float { position:fixed; right:18px; bottom:18px; background:#25d366; color:#fff; width:58px; height:58px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:28px; box-shadow:0 4px 14px rgba(0,0,0,.3); z-index:60; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <div class="logo">REDVERG <span>Мыски</span></div>
+    <a class="hphone" href="tel:+79609076376">+7 960 907-63-76<small>звоните — подскажем наличие</small></a>
+    <a class="btn" href="#katalog">Смотреть каталог</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Магазин инструментов и садовой техники в Мысках</h1>
+    <p>REDVERG, Квалитет, Concorde — официальный ассортимент. Снегоуборщики, генераторы, бензопилы, сварка, расходники. Подскажем, подберём, дадим гарантию.</p>
+    <a class="btn" href="tel:+79609076376">Позвонить +7 960 907-63-76</a>&nbsp;&nbsp;
+    <a class="btn-outline" style="border-color:#fff;color:#fff" href="#katalog">Каталог</a>
+    <div class="hours">🕒 Пн–пт: 9:00–19:00 · Сб: 9:00–18:00 · Вс: 9:00–17:00</div>
+  </div>
+</div>
+
+<section id="katalog" class="grey">
+  <div class="wrap">
+    <h2>Каталог <b>по направлениям</b></h2>
+    <div class="grid g8">
+<div class="ccard"><div class="cico">🪚</div><div class="cname">Садовая техника</div><div class="cdesc">Бензопилы, триммеры, мотоблоки, насосные станции</div><a class="btn-sm" href="tel:+79609076376">Узнать наличие</a></div>
+<div class="ccard"><div class="cico">🔩</div><div class="cname">Электроинструмент</div><div class="cdesc">Шуруповёрты, дрели, УШМ, перфораторы, пилы</div><a class="btn-sm" href="tel:+79609076376">Узнать наличие</a></div>
+<div class="ccard"><div class="cico">⚡</div><div class="cname">Расходники</div><div class="cdesc">Биты, круги, цепи, масла, электроды, лески</div><a class="btn-sm" href="tel:+79609076376">Узнать наличие</a></div>
+<div class="ccard"><div class="cico">🔌</div><div class="cname">Силовая техника</div><div class="cdesc">Генераторы, ПЗУ, зарядные устройства</div><a class="btn-sm" href="tel:+79609076376">Узнать наличие</a></div>
+<div class="ccard"><div class="cico">❄️</div><div class="cname">Зимняя техника</div><div class="cdesc">Снегоуборщики, лопаты, скреперы, антилёд</div><a class="btn-sm" href="tel:+79609076376">Узнать наличие</a></div>
+<div class="ccard"><div class="cico">🔥</div><div class="cname">Климатическое оборудование</div><div class="cdesc">Тепловые пушки, воздухонагреватели</div><a class="btn-sm" href="tel:+79609076376">Узнать наличие</a></div>
+<div class="ccard"><div class="cico">🔧</div><div class="cname">Ручной инструмент Квалитет</div><div class="cdesc">Ключи, головки, отвёртки, струбцины, метизы</div><a class="btn-sm" href="tel:+79609076376">Узнать наличие</a></div>
+<div class="ccard"><div class="cico">🚗</div><div class="cname">Авто и мойка</div><div class="cdesc">Мойки высокого давления, автохимия, масла</div><a class="btn-sm" href="tel:+79609076376">Узнать наличие</a></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Хиты <b>продаж</b></h2>
+    <div class="grid g3">
+<div class="tcard">
+  <div class="tag">Зима</div>
+  <div class="tname">Снегоуборщик REDVERG RD-ESB45/2000</div>
+  <div class="p">от 12 890 ₽</div><div class="note">Электрический, 2000 Вт — входной ценник сезона</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Зима</div>
+  <div class="tname">Снегоуборщик REDVERG RD-SB56/7W</div>
+  <div class="p">от 50 990 ₽</div><div class="note">Бензиновый, 7 л.с., ширина 56 см</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Зима</div>
+  <div class="tname">Снегоуборщик REDVERG RD-SB56/7E</div>
+  <div class="p">от 55 990 ₽</div><div class="note">Бензиновый с электростартером</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Зима</div>
+  <div class="tname">Пуско-зарядное REDVERG RD-SC-250</div>
+  <div class="p">от 14 290 ₽</div><div class="note">Запуск авто в мороз и зарядка АКБ</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Зима</div>
+  <div class="tname">Тепловая пушка REDVERG RD-EHR2A</div>
+  <div class="p">от 3 490 ₽</div><div class="note">Электрическая, 2000 Вт — для гаража и дачи</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Зима</div>
+  <div class="tname">Воздухонагреватель REDVERG RD-EHC3</div>
+  <div class="p">Цена по запросу</div><div class="note">Спросите цену и наличие</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Силовая</div>
+  <div class="tname">Генератор REDVERG RD-G8000ENA</div>
+  <div class="p">Цена по запросу</div><div class="note">8 кВт — резерв для дома и мастерской</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Силовая</div>
+  <div class="tname">Генератор REDVERG RD-G1000</div>
+  <div class="p">Цена по запросу</div><div class="note">Компактный — акционная цена, уточняйте</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Сварка</div>
+  <div class="tname">Сварочный инвертор Ресанта САИ-190</div>
+  <div class="p">Цена по запросу</div><div class="note">Популярный бытовой инвертор</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Сварка</div>
+  <div class="tname">Сварочный полуавтомат REDVERG RD-MIG140</div>
+  <div class="p">Цена по запросу</div><div class="note">Полуавтомат для гаража и СТО</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Сварка</div>
+  <div class="tname">Маска сварщика хамелеон WM 505</div>
+  <div class="p">Цена по запросу</div><div class="note">Хит продаж — бирают со сваркой</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Сварка</div>
+  <div class="tname">Электроды ESAB OK 46.00 ф3,0</div>
+  <div class="p">Цена по запросу</div><div class="note">Упаковка 2,5/4 кг — всегда на полке</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Электроинструмент</div>
+  <div class="tname">Циркулярная пила REDVERG RD-SS250-2000</div>
+  <div class="p">Цена по запросу</div><div class="note">Настольная, хит года — успевайте</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Электроинструмент</div>
+  <div class="tname">Дисковая пила REDVERG RD-CS180</div>
+  <div class="p">Цена по запросу</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Электроинструмент</div>
+  <div class="tname">Шуруповёрт REDVERG RD-S18/U</div>
+  <div class="p">Цена по запросу</div><div class="note">Аккумуляторный, платформа UNIMAX 18V</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Электроинструмент</div>
+  <div class="tname">Ударный шуруповёрт RD-IS18BL</div>
+  <div class="p">Цена по запросу</div><div class="note">Бесщёточный, 18V</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Электроинструмент</div>
+  <div class="tname">Перфоратор REDVERG RD-RH870D</div>
+  <div class="p">Цена по запросу</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Электроинструмент</div>
+  <div class="tname">УШМ REDVERG RD-AG1400-125E</div>
+  <div class="p">Цена по запросу</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Электроинструмент</div>
+  <div class="tname">Эксцентриковая шлифмашина RD-OS55-150</div>
+  <div class="p">Цена по запросу</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Садовая</div>
+  <div class="tname">Бензопила REDVERG RD-GC55-18</div>
+  <div class="p">Цена по запросу</div><div class="note">Профессиональный класс, шина 18″</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Садовая</div>
+  <div class="tname">Бензопила REDVERG RD-GC45-16</div>
+  <div class="p">Цена по запросу</div><div class="note">Оптимальная для дачи</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Садовая</div>
+  <div class="tname">Триммер REDVERG RD-GB435</div>
+  <div class="p">Цена по запросу</div><div class="note">Бензиновый, к сезону — спрашивайте</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Садовая</div>
+  <div class="tname">Станция насосная REDVERG</div>
+  <div class="p">Цена по запросу</div><div class="note">Несколько моделей под водоснабжение</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Аккумуляторы 18V</div>
+  <div class="tname">Аккумулятор UNIMAX 18V 4,0 Ач</div>
+  <div class="p">Цена по запросу</div><div class="note">Подходит ко всей платформе 18V</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Аккумуляторы 18V</div>
+  <div class="tname">Аккумулятор UNIMAX 18V 6,0 Ач</div>
+  <div class="p">Цена по запросу</div><div class="note">Автономность на весь день</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Расходники</div>
+  <div class="tname">Круг отрезной 355×3,0 мм</div>
+  <div class="p">Цена по запросу</div><div class="note">Для УШМ по металлу</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Авто</div>
+  <div class="tname">Средство для бесконтактной мойки 1 л</div>
+  <div class="p">Цена по запросу</div><div class="note">Самый ходовой расходник — всегда в наличии</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Расходники</div>
+  <div class="tname">Масло REDVERG 4-такт SAE 30 (0,6 л)</div>
+  <div class="p">Цена по запросу</div><div class="note">Для мотоблоков, генераторов, газонокосилок</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Расходники</div>
+  <div class="tname">Масло 2Т Basic (1 л)</div>
+  <div class="p">Цена по запросу</div><div class="note">Для бензопил и триммеров</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Расходники</div>
+  <div class="tname">Цепь REDVERG NT (ходовые размеры)</div>
+  <div class="p">Цена по запросу</div><div class="note">52/56/64/66/72 звена — подберём по марке</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Ручной инструмент</div>
+  <div class="tname">Набор отвёрток Квалитет 71 предмет</div>
+  <div class="p">Цена по запросу</div><div class="note">Подарочный вариант — к Новому году</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Ручной инструмент</div>
+  <div class="tname">Магнит сварочный Квалитет</div>
+  <div class="p">Цена по запросу</div><div class="note">Для фиксации деталей при сварке</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div><div class="tcard">
+  <div class="tag">Расходники</div>
+  <div class="tname">Перчатки х/б с ПВХ</div>
+  <div class="p">Цена по запросу</div><div class="note">От 40 ₽ — всегда на кассе</div>
+  <a class="btn-sm" href="tel:+79609076376">Узнать наличие</a>
+</div>
+    </div>
+    <p style="margin-top:24px;color:#666;font-size:14px">Цены «от» — по официальным прайсам производителя и могут отличаться от розничных в магазине. Точную цену и наличие уточняйте по телефону +7 960 907-63-76.</p>
+  </div>
+</section>
+
+<section class="grey">
+  <div class="wrap">
+    <h2>Почему <b>покупают у нас</b></h2>
+    <div class="grid g3">
+<div class="wcard"><div class="wname">Официальный продавец</div><div class="wdesc">REDVERG, Квалитет, Concorde — фирменный ассортимент, гарантия производителя</div></div>
+<div class="wcard"><div class="wname">Расходники всегда на месте</div><div class="wdesc">Цепи, биты, масла, электроды — то, что нужно сегодня, есть сегодня</div></div>
+<div class="wcard"><div class="wname">Консультация специалиста</div><div class="wdesc">Подберём инструмент под задачу — от дачной пилы до сварки</div></div>
+<div class="wcard"><div class="wname">Рассрочка</div><div class="wdesc">Доступна оплата картой «Совкомкард» в рассрочку</div></div>
+      <div class="wcard"><div class="wname">Всё в одном месте</div><div class="wdesc">Инструмент + расходники + запчасти: не нужно ехать в Новокузнецк за цепью или кругом</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contacts" id="contacts">
+  <div class="wrap">
+    <h2>Контакты</h2>
+    <div class="crow">
+      <div>
+        <div class="clabel">Адрес</div>
+        <div class="cval">Кемеровская область, г. Мыски, ул. Советская, 51Б/3А</div>
+        <div class="clabel" style="margin-top:18px">Режим работы</div>
+        <div class="cval">Пн–пт: 9:00–19:00 · Сб: 9:00–18:00 · Вс: 9:00–17:00</div>
+      </div>
+      <div>
+        <div class="clabel">Телефон</div>
+        <div class="cval"><a href="tel:+79609076376" style="color:#fff">+7 960 907-63-76</a></div>
+        <div class="clabel" style="margin-top:18px">WhatsApp</div>
+        <div class="cval"><a href="https://wa.me/79609076376?text=Здравствуйте! Хочу уточнить наличие товара в магазине REDVERG в Мысках." style="color:#25d366">Написать в WhatsApp</a></div>
+        <a class="mapbtn" href="https://yandex.ru/maps/?text=Мыски, улица Советская, 51Б/3А" target="_blank">📍 Открыть нас на Яндекс.Картах</a>
+        <!-- Совет: замените блок ниже на код виджета Яндекс.Карт, если захотите карту прямо на странице.
+             Яндекс.Карты → найти адрес → «Поделиться» → «Виджет» → скопировать HTML и вставить сюда. -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Магазин инструментов REDVERG · Кемеровская область, г. Мыски, ул. Советская, 51Б/3А · +7 960 907-63-76 · Пн–пт: 9:00–19:00 · Сб: 9:00–18:00 · Вс: 9:00–17:00</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/79609076376?text=Здравствуйте! Хочу уточнить наличие товара в магазине REDVERG в Мысках." title="Написать в WhatsApp">💬</a>
+
+</body>
+</html>
